@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metalink xmlns="urn:ietf:params:xml:ns:metalink">
+  <file name="bosh-stemcell-1.1580-alicloud-kvm-ubuntu-jammy-go_agent.tgz">
+    <hash type="sha-512">2e0402f5667b037361788e5477924cfe5099be95745d8f9b106b324eca19f8c09dd39024cfb99f054832b463cfd215b53bd7fbedda18c928b56de0f854542718</hash>
+    <hash type="sha-256">fd8d3aea821db950525f484db9df7d7ed321ab72687bff691ef9adb05d24578b</hash>
+    <hash type="sha-1">6ffe330079988152ea6e953bc2a614a9427383e5</hash>
+    <hash type="md5">c000c56b2fb4fca10e09595f0e51b714</hash>
+    <size>1247526906</size>
+    <url>https://storage.googleapis.com/bosh-core-stemcells-candidate/alicloud/bosh-stemcell-1.1580-alicloud-kvm-ubuntu-jammy-go_agent.tgz</url>
+    <version>1.1580</version>
+  </file>
+  <file name="bosh-stemcell-1.1580-aws-xen-hvm-ubuntu-jammy-go_agent.tgz">
+    <hash type="sha-512">07eabe4630ca0d5d0a3590b5308e90e7b2e235ffd3b3f65358e66e732d4845e4d519e3099a362b1cad23b29112dc61b4c8ad82285bba950663e3568d1f57d638</hash>
+    <hash type="sha-256">6361d047a8aaed82e21d1f2493b902ad37cbd80b2d4e22888329e65d81f724d5</hash>
+    <hash type="sha-1">db17a388e8ec6d4bb1575c724ecea2587ca76c46</hash>
+    <hash type="md5">c90c212bce5572e0ba90c21881014f99</hash>
+    <size>1249016013</size>
+    <url>https://storage.googleapis.com/bosh-core-stemcells-candidate/aws/bosh-stemcell-1.1580-aws-xen-hvm-ubuntu-jammy-go_agent.tgz</url>
+    <version>1.1580</version>
+  </file>
+  <file name="bosh-stemcell-1.1580-azure-hyperv-ubuntu-jammy-go_agent.tgz">
+    <hash type="sha-512">8c9411d43b3ee873d26f9fd58615f6f9a708ecb345f90f91dcee8c7f0cc379080cdffce2995437b298314d2c108a2ee1accc9699bebfa5a2370029009da427a2</hash>
+    <hash type="sha-256">94356e9fed1a12e53fec4aac729acbe3a5caa8ebc319de3313f469ed1e0893ab</hash>
+    <hash type="sha-1">c72332091e4bc99a9404846559ab4220da75c21c</hash>
+    <hash type="md5">25c6132c3fbc424d0af158f5ca87294e</hash>
+    <size>1264938126</size>
+    <url>https://storage.googleapis.com/bosh-core-stemcells-candidate/azure/bosh-stemcell-1.1580-azure-hyperv-ubuntu-jammy-go_agent.tgz</url>
+    <version>1.1580</version>
+  </file>
+  <file name="bosh-stemcell-1.1580-google-kvm-ubuntu-jammy-go_agent.tgz">
+    <hash type="sha-512">068a6ccd95fbcafd777f766acb118abf584987624c888ceda884e38ede4f4ada9d54bf5e1df2a78a5ccad5e4ecff5fc4060168323838766b232ddd3f0652b65d</hash>
+    <hash type="sha-256">f220f3b1f17a6b25250054c080c5956b37539cb4a7678f485eff520e0aa7ede5</hash>
+    <hash type="sha-1">acc9530cbaa93d82a6f7b63d5882dfb3e82f9386</hash>
+    <hash type="md5">9d07a2e073a5ee5d536923f03bccde0b</hash>
+    <size>1266754466</size>
+    <url>https://storage.googleapis.com/bosh-core-stemcells-candidate/google/bosh-stemcell-1.1580-google-kvm-ubuntu-jammy-go_agent.tgz</url>
+    <version>1.1580</version>
+  </file>
+  <file name="bosh-stemcell-1.1580-openstack-kvm-ubuntu-jammy-go_agent-raw.tgz">
+    <hash type="sha-512">7b235b987cdc9c9ef3d7ff74879d02b75a2bb60a624a5e5e3ae519964834875ec7bbd3ad187a56b7db690d70d0336dadaf72e0caf76a00d28b8fbe1d29e8ffc3</hash>
+    <hash type="sha-256">0e6ca24610cfdd17ff34c946f99ea302f22fa92e4ee1ab2877bf4f33f7e71e9a</hash>
+    <hash type="sha-1">abc7ae2a46a1266c7eb9d4fd86448876a3cf3f00</hash>
+    <hash type="md5">ee8308669c545bd9880ecd3fae21b2ba</hash>
+    <size>1249331177</size>
+    <url>https://storage.googleapis.com/bosh-core-stemcells-candidate/openstack/bosh-stemcell-1.1580-openstack-kvm-ubuntu-jammy-go_agent-raw.tgz</url>
+    <version>1.1580</version>
+  </file>
+  <file name="bosh-stemcell-1.1580-openstack-kvm-ubuntu-jammy-go_agent.tgz">
+    <hash type="sha-512">bbe1deadb26d90a7f57915b71fe42b2b8db28d606e3680f3c8169a6748adea306f85c5683293a3ab8df7e84a38ab39512dcb791df26b395ecec8771b346fee59</hash>
+    <hash type="sha-256">67ccad5767b9c068788d212419076bfc6cbd1043396a328a755344be7baef6c9</hash>
+    <hash type="sha-1">735e48b7fec56b17568db5bf43502f1442c4a5aa</hash>
+    <hash type="md5">f7d0b7dd16ab3b47b8a81d1fee3a90c8</hash>
+    <size>1331234729</size>
+    <url>https://storage.googleapis.com/bosh-core-stemcells-candidate/openstack/bosh-stemcell-1.1580-openstack-kvm-ubuntu-jammy-go_agent.tgz</url>
+    <version>1.1580</version>
+  </file>
+  <file name="bosh-stemcell-1.1580-vcloud-esxi-ubuntu-jammy-go_agent.tgz">
+    <hash type="sha-512">a569568727de4b40a0077f783959fd390cbc42c29a2cb87327e3fe5ed9d4335e1482faa43676a93942c1a26d02e6b00ad7fdaf1264cda1b73e0a5c0d3f849b34</hash>
+    <hash type="sha-256">c8ed7aaf550cb181b0e789a38c891bc954412271f81782263e0a195cb8a63a6e</hash>
+    <hash type="sha-1">b14207da030d769ead0b2bc318e7344d19925d4d</hash>
+    <hash type="md5">38471fb45099028041a1f0f1c4fd8949</hash>
+    <size>1354332015</size>
+    <url>https://storage.googleapis.com/bosh-core-stemcells-candidate/vcloud/bosh-stemcell-1.1580-vcloud-esxi-ubuntu-jammy-go_agent.tgz</url>
+    <version>1.1580</version>
+  </file>
+  <file name="bosh-stemcell-1.1580-vsphere-esxi-ubuntu-jammy-go_agent.tgz">
+    <hash type="sha-512">72495a8ad505fa8e717ef44eda028b13ef660bc0e1f4edae85118d4dd0ceaa63ebce504efcdcc7d8a0703d1b8a3f43a900b9604c09051fe51c4153545d795c08</hash>
+    <hash type="sha-256">ddcfae92224a98938664b82a2efe46c4daa5178ab6fca398b2b7b7d9ce7b4377</hash>
+    <hash type="sha-1">30da3afac439c5085e18e8b3132b7eea489c45da</hash>
+    <hash type="md5">20220c5a84fb6e90e087a3e209fc3a29</hash>
+    <size>1354029563</size>
+    <url>https://storage.googleapis.com/bosh-core-stemcells-candidate/vsphere/bosh-stemcell-1.1580-vsphere-esxi-ubuntu-jammy-go_agent.tgz</url>
+    <version>1.1580</version>
+  </file>
+  <file name="bosh-stemcell-1.1580-warden-boshlite-ubuntu-jammy-go_agent.tgz">
+    <hash type="sha-512">41ee8b97d0eb4da2e2ced7ca5206ffe6d466ad528a43d14689f9486ca9dc0420120e41f68e6fbc515ea0bf8ee11ed4db865ee47ed2b8c7ef6edf1f8d21210f9c</hash>
+    <hash type="sha-256">5345a26ed7cf80fbeb4b31a5f51f9ad1ef875aa4cd6cac6a6122161fadc7a2d1</hash>
+    <hash type="sha-1">475e42b65aafea2386962fc3fa005cffbe05972c</hash>
+    <hash type="md5">f22ed5dcd34b3e406e60159388186095</hash>
+    <size>1243289744</size>
+    <url>https://storage.googleapis.com/bosh-core-stemcells-candidate/warden/bosh-stemcell-1.1580-warden-boshlite-ubuntu-jammy-go_agent.tgz</url>
+    <version>1.1580</version>
+  </file>
+  <generator>metalink.dpb587.github.io/0.0.0</generator>
+</metalink>
