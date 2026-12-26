@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metalink xmlns="urn:ietf:params:xml:ns:metalink">
+  <file name="bosh-stemcell-1.149-alicloud-kvm-ubuntu-resolute.tgz">
+    <hash type="sha-512">60c1c254fd88215fc8405210c0bfbb01952f174e509627fe08de248a4d0350f23796d798169a359f84d2f0bdd2249d2b3542eedb1f4d2d15f31d804337243c89</hash>
+    <hash type="sha-256">309a85a4f795a8bffafa524c7cc68dd88c1b286a0eaa7848411fc00fd3c07167</hash>
+    <hash type="sha-1">8fdde702b1659f7e08f9da46b57a7d156efac387</hash>
+    <hash type="md5">97eb943fd75e0aa399bed29b57ffe8ef</hash>
+    <size>615145197</size>
+    <url>https://storage.googleapis.com/bosh-core-stemcells-candidate/alicloud/bosh-stemcell-1.149-alicloud-kvm-ubuntu-resolute.tgz</url>
+    <version>1.149</version>
+  </file>
+  <file name="bosh-stemcell-1.149-aws-xen-hvm-ubuntu-resolute.tgz">
+    <hash type="sha-512">db5acf4283324c5d5ae09ac217a1f80c8926d1440495d650aa0d6213974b491bb1a0103344e08f212c02131cc0098712c6af002064096e2f6cedb0770d46c9cd</hash>
+    <hash type="sha-256">7a60e465521a0b8c3e7c6de564311ccced7ed6796a68ecb4dbd33e57d6e9cba2</hash>
+    <hash type="sha-1">cebf4e63aa3440f081dbf9c077f90e008063e1a4</hash>
+    <hash type="md5">7d6b16d3f5d5b9e0fdb61effb3216b16</hash>
+    <size>614884458</size>
+    <url>https://storage.googleapis.com/bosh-core-stemcells-candidate/aws/bosh-stemcell-1.149-aws-xen-hvm-ubuntu-resolute.tgz</url>
+    <version>1.149</version>
+  </file>
+  <file name="bosh-stemcell-1.149-azure-hyperv-ubuntu-resolute.tgz">
+    <hash type="sha-512">9a4ae7fcbaacfec022c638e9d19403bb4bfe5f821fadb2bd11e8a4552fbcb939365a3fb1319d18affcd6042cecdd9869e932ec3936c6cee8735d36846cff5220</hash>
+    <hash type="sha-256">01f5d536fa3b38bd407e883badf9f923df103d1e4452f6f1b8c06ea4125ffaa8</hash>
+    <hash type="sha-1">0cd43b3038219791ea18a45d8e1858839b39a918</hash>
+    <hash type="md5">ab1c877d717a601d4a61c2e0df1def92</hash>
+    <size>633560353</size>
+    <url>https://storage.googleapis.com/bosh-core-stemcells-candidate/azure/bosh-stemcell-1.149-azure-hyperv-ubuntu-resolute.tgz</url>
+    <version>1.149</version>
+  </file>
+  <file name="bosh-stemcell-1.149-google-kvm-ubuntu-resolute.tgz">
+    <hash type="sha-512">98919c08e045a53405fb36389daf7691d96ff27ef45896de71d4e0309078aeff968530fd4b2082a5e0a817b024af4744efae9cac826de5edf462b701fbf74408</hash>
+    <hash type="sha-256">12799a0972cb2c915286e4c32657c3c4bca21de8872f28b7fdea0b69444170e1</hash>
+    <hash type="sha-1">f9320002d2d62782b01d1465bf0da18c49d5be8f</hash>
+    <hash type="md5">72d44332ef73775ee5d6791dd55d4dd1</hash>
+    <size>634573537</size>
+    <url>https://storage.googleapis.com/bosh-core-stemcells-candidate/google/bosh-stemcell-1.149-google-kvm-ubuntu-resolute.tgz</url>
+    <version>1.149</version>
+  </file>
+  <file name="bosh-stemcell-1.149-oci-container-ubuntu-resolute-rosetta.tgz">
+    <hash type="sha-512">a5973eb435dbd74e4e65c9987802311e031033d8fba07534026ce5535344bf97960383b8c120f6316d365e75a9471013c26b249af1fec8da6b1bdae87eec1806</hash>
+    <hash type="sha-256">6f16bf96f796dcff24a95004aa2b15575dea7010ce6d5b9554a4572b25563a06</hash>
+    <hash type="sha-1">dd253d2bd57e308b49bdf3200491f07a24fc61d9</hash>
+    <hash type="md5">241b20c752b88e95c2d878d142de6098</hash>
+    <size>617588619</size>
+    <url>https://storage.googleapis.com/bosh-core-stemcells-candidate/oci/bosh-stemcell-1.149-oci-container-ubuntu-resolute-rosetta.tgz</url>
+    <version>1.149</version>
+  </file>
+  <file name="bosh-stemcell-1.149-oci-container-ubuntu-resolute.tgz">
+    <hash type="sha-512">7b146ef5ec4e72eb152df79fb12fe91db181fc5c014407abd90ce51d749e246444eea88d490c33063fb75fcf93baec29ebda5223b76c7ad656093d7008d213a8</hash>
+    <hash type="sha-256">c043377d1da52f219021ff30564455ec875f7f53950096c3c050039e521e32be</hash>
+    <hash type="sha-1">2340fe75f3474e5e227de11a94207635c950e32d</hash>
+    <hash type="md5">cc91817fc8872f1e2f8091759f612631</hash>
+    <size>603356313</size>
+    <url>https://storage.googleapis.com/bosh-core-stemcells-candidate/oci/bosh-stemcell-1.149-oci-container-ubuntu-resolute.tgz</url>
+    <version>1.149</version>
+  </file>
+  <file name="bosh-stemcell-1.149-openstack-kvm-ubuntu-resolute-raw.tgz">
+    <hash type="sha-512">8529505344b7d21f6cf0fed2b6bb45ba1a35af3e62e4ac0c05e0edc4c8f027d8d8c7b19f47e305483924356e3ec8731fc0d517a8e283c1d1abb5ad02e37e884d</hash>
+    <hash type="sha-256">da818698d604ef2ad8ecd476312157076054b1326c59df23af05e3b7bf71c6aa</hash>
+    <hash type="sha-1">702d6246ccbe34a6465d64b8d3b337e6b3c8ff18</hash>
+    <hash type="md5">7af4e8d10ff4a8adf82a299aee89c605</hash>
+    <size>615213108</size>
+    <url>https://storage.googleapis.com/bosh-core-stemcells-candidate/openstack/bosh-stemcell-1.149-openstack-kvm-ubuntu-resolute-raw.tgz</url>
+    <version>1.149</version>
+  </file>
+  <file name="bosh-stemcell-1.149-openstack-kvm-ubuntu-resolute.tgz">
+    <hash type="sha-512">248009c648eeeb5115ece1a795346f020faee7e0a6ed1b5ab615c9e1046d19a978ee896c3ec435a8f885c680d462f8ca354e852a3a8ee31a0affb16c7ac03bac</hash>
+    <hash type="sha-256">68999a82a73d330325286a368c5d4a47ca147170a3d35715b34f1529f60ad694</hash>
+    <hash type="sha-1">946badcda403b4fdd532100b20f62d2b2a3be046</hash>
+    <hash type="md5">611a98abe630a03b8e2405a780cc5a7e</hash>
+    <size>655598095</size>
+    <url>https://storage.googleapis.com/bosh-core-stemcells-candidate/openstack/bosh-stemcell-1.149-openstack-kvm-ubuntu-resolute.tgz</url>
+    <version>1.149</version>
+  </file>
+  <file name="bosh-stemcell-1.149-vsphere-esxi-ubuntu-resolute.tgz">
+    <hash type="sha-512">ac8fb5a30e5cb1df203f9d702ac3f1badff8cc16562d77e8787d910447698c517ddfcbc6bb8a62cafcae093994deb0aea3dffb42ac2b48040fe703db25cf1622</hash>
+    <hash type="sha-256">97df740a5e2e0a79a5b60e53396cbb9b64ac1d8043ad37d3da949ccd3ab52799</hash>
+    <hash type="sha-1">57a6be475c27ca6a119358bc3efdc94d7b6012c1</hash>
+    <hash type="md5">be3d38d06b341a04d141aca405920eb4</hash>
+    <size>673213512</size>
+    <url>https://storage.googleapis.com/bosh-core-stemcells-candidate/vsphere/bosh-stemcell-1.149-vsphere-esxi-ubuntu-resolute.tgz</url>
+    <version>1.149</version>
+  </file>
+  <generator>metalink.dpb587.github.io/0.0.0</generator>
+</metalink>
